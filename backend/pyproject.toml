@@ -19,7 +19,7 @@ dependencies = [
 ]
 
 [dependency-groups]
-embedding = ["torch==2.14.0", "transformers==5.17.0", "peft==0.21.0"]
+embedding = ["torch==2.14.0", "transformers==5.25.0", "peft==0.21.0"]
 dev = [
     "pytest>=8.3,<10",
     "pytest-asyncio>=0.25,<2",
